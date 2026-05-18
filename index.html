@@ -1,0 +1,1265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bangalore Engineering Admissions | Expert Counselling</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="thirdstyle.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a class="logo" href="#">
+          <img src="assets/logo.png" alt="MQEA Logo" class="logo-img" />
+          <div class="logo-text">
+            Management Quota Engineering Admissions
+            <span>Bangalore · Est. 2012</span>
+          </div>
+        </a>
+        <div class="nav-links">
+          <a href="#why">Why Us</a>
+          <a href="#colleges">Colleges</a>
+          <a href="#process">Process</a>
+          <a href="#testimonials">Success Stories</a>
+          <a href="#faq">FAQ</a>
+          <a
+            href="#"
+            class="nav-cta"
+            onclick="
+              openPopup();
+              return false;
+            "
+            >Free Counselling</a
+          >
+        </div>
+        <div class="hamburger" onclick="toggleMobile()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#why" onclick="toggleMobile()">Why Us</a>
+      <a href="#colleges" onclick="toggleMobile()">Colleges</a>
+      <a href="#process" onclick="toggleMobile()">Process</a>
+      <a href="#testimonials" onclick="toggleMobile()">Success Stories</a>
+      <a href="#faq" onclick="toggleMobile()">FAQ</a>
+      <a
+        href="#"
+        onclick="
+          openPopup();
+          toggleMobile();
+          return false;
+        "
+        style="color: var(--gold); font-weight: 700"
+        >🎓 Free Counselling →</a
+      >
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80"
+          alt="Engineering campus"
+        />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-pattern"></div>
+      <div class="hero-content">
+        <div>
+          <div class="hero-badge">🎓 Trusted by 5000+ Students Since 2009</div>
+          <h1 class="hero-title">
+            Bangalore Engineering
+            <span class="accent">Admission Guidance</span>
+            for Top Colleges
+          </h1>
+          <p class="hero-subtitle">
+            Get expert counselling and end-to-end admission support for
+            Bangalore's leading engineering institutions through management
+            quota guidance — simplified, fast, and stress-free.
+          </p>
+          <div class="trust-colleges">
+            <p class="trust-label">Our Partner Colleges</p>
+            <div class="college-tags">
+              <span class="college-tag">🏛 RV College</span>
+              <span class="college-tag">🏛 MS Ramaiah</span>
+              <span class="college-tag">🏛 BMSCE</span>
+              <span class="college-tag">🏛 Dayananda Sagar</span>
+              <span class="college-tag">🏛 New Horizon</span>
+              <span class="college-tag">🏛 CMR</span>
+              <span class="college-tag">+ 12 more</span>
+            </div>
+          </div>
+          <div class="hero-btns">
+            <a href="tel:+917676080008" class="btn-primary"
+              >📞 Talk to Counsellor</a
+            >
+            <button class="btn-secondary" onclick="openPopup()">
+              📩 Get Eligibility Check
+            </button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3 class="hero-card-title">Quick Eligibility Check</h3>
+          <p class="hero-card-sub">Free — takes under 60 seconds</p>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-num">5000+</div>
+              <div class="stat-label">Students Placed</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">18+</div>
+              <div class="stat-label">Partner Colleges</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">15yr</div>
+              <div class="stat-label">Experience</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">98%</div>
+              <div class="stat-label">Success Rate</div>
+            </div>
+          </div>
+          <div class="quick-form">
+            <input type="text" placeholder="Your Full Name" id="hName" />
+            <input type="tel" placeholder="Mobile Number" id="hPhone" />
+            <input
+              type="text"
+              placeholder="10+2 Percentage / Rank"
+              id="hScore"
+            />
+            <button class="btn-primary" onclick="openPopup()">
+              Check My Eligibility →
+            </button>
+            <p class="form-note">🔒 100% confidential · No spam calls</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <span class="marquee-item"
+          >🏆 RV College of Engineering <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 MS Ramaiah Institute <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 BMS College of Engineering
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 Dayananda Sagar University
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 New Horizon College <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 CMR Institute of Technology
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 PES University <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 Jain University <span class="marquee-dot">✦</span></span
+        >
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee-item"
+          >🏆 RV College of Engineering <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 MS Ramaiah Institute <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 BMS College of Engineering
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 Dayananda Sagar University
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 New Horizon College <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 CMR Institute of Technology
+          <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 PES University <span class="marquee-dot">✦</span></span
+        >
+        <span class="marquee-item"
+          >🏆 Jain University <span class="marquee-dot">✦</span></span
+        >
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-band">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-big" data-target="5000">0</div>
+          <div class="stat-name">Students Successfully Placed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big" data-target="18">0</div>
+          <div class="stat-name">Partner Colleges in Bangalore</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big" data-target="15">0</div>
+          <div class="stat-name">Years of Industry Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big" data-target="98">0</div>
+          <div class="stat-name">% Admission Success Rate</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section" id="why">
+      <div class="why-inner">
+        <div class="section-label">
+          Why Management Quota Engineering Admissions
+        </div>
+        <h2 class="section-title">
+          We Don't Just Counsel.<br />We Get You In.
+        </h2>
+        <div class="why-grid">
+          <div class="why-img-wrap">
+            <img src="assets/study1.png" alt="Students in campus" />
+            <div class="why-img-badge">
+              <strong>98%</strong>
+              <span>Admission Success</span>
+            </div>
+          </div>
+          <div class="why-features">
+            <div class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <div>
+                <div class="feature-title">Direct Management Quota Access</div>
+                <div class="feature-desc">
+                  We have established partnerships with admission committees
+                  across 18+ top Bangalore colleges, giving you a direct seat
+                  advantage others simply can't offer.
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📋</div>
+              <div>
+                <div class="feature-title">Complete Documentation Support</div>
+                <div class="feature-desc">
+                  From KCET/COMEDK paperwork to college-specific application
+                  forms — we handle every document so you focus only on your
+                  future.
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <div class="feature-title">48-Hour Seat Confirmation</div>
+                <div class="feature-desc">
+                  We know admission deadlines are brutal. Our streamlined
+                  process ensures most students receive a confirmed seat within
+                  48 hours of enquiry.
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">💰</div>
+              <div>
+                <div class="feature-title">Transparent Fee Structure</div>
+                <div class="feature-desc">
+                  No hidden charges. No last-minute surprises. You get a full
+                  written breakdown of all fees — college, management, and
+                  service — upfront.
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">📱</div>
+              <div>
+                <div class="feature-title">WhatsApp-First Communication</div>
+                <div class="feature-desc">
+                  Your dedicated counsellor is available on WhatsApp 7 days a
+                  week. Real people, real updates — not bots, not auto-replies.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE BOXES -->
+    <section class="features-row">
+      <div class="feat-row-inner">
+        <div class="centered">
+          <div class="section-label">What We Offer</div>
+          <h2 class="section-title">End-to-End Admission Solutions</h2>
+        </div>
+        <div class="feat-row-grid">
+          <div class="feat-box">
+            <div class="feat-emoji">🎓</div>
+            <div class="feat-title">Management Quota Seats</div>
+            <div class="feat-desc">
+              Access confirmed seats through management quota in NAAC-A
+              accredited colleges across Bangalore.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">🔍</div>
+            <div class="feat-title">Free Eligibility Analysis</div>
+            <div class="feat-desc">
+              Submit your marks and get a personalised report of colleges you
+              qualify for — at zero cost.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">📞</div>
+            <div class="feat-title">Dedicated Counsellor</div>
+            <div class="feat-desc">
+              One counsellor assigned to you from day one — no passing around,
+              no confusion, ever.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">🏆</div>
+            <div class="feat-title">Placement-Ranked Colleges</div>
+            <div class="feat-desc">
+              We prioritise colleges with strong placement records at Infosys,
+              Wipro, TCS, and top MNCs.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">🔐</div>
+            <div class="feat-title">Secure & Confidential</div>
+            <div class="feat-desc">
+              Your data is never shared or sold. We operate with complete
+              confidentiality and professional ethics.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">🌐</div>
+            <div class="feat-title">NRI & Out-of-State Quota</div>
+            <div class="feat-desc">
+              Special guidance for NRI quota and students from outside Karnataka
+              looking for Bangalore admissions.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">📚</div>
+            <div class="feat-title">Branch Selection Help</div>
+            <div class="feat-desc">
+              Not sure which branch to pick? Our counsellors guide you based on
+              aptitude, job market, and future scope.
+            </div>
+          </div>
+          <div class="feat-box">
+            <div class="feat-emoji">💳</div>
+            <div class="feat-title">Education Loan Assistance</div>
+            <div class="feat-desc">
+              We connect you with trusted banking partners for smooth education
+              loan processing at the best rates.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLEGES -->
+    <section class="colleges-section" id="colleges">
+      <div class="colleges-inner">
+        <div class="centered">
+          <div class="section-label">Our Partner Colleges</div>
+          <h2 class="section-title">
+            Bangalore's Finest Engineering Institutions
+          </h2>
+          <p class="section-desc">
+            We have secured management quota access in these prestigious
+            colleges, with proven placement records.
+          </p>
+        </div>
+        <div class="colleges-grid">
+          <div class="college-card">
+            <img
+              class="college-img"
+              src="assets/rvcollege.jpg"
+              alt="RV College"
+            />
+            <div class="college-body">
+              <div class="college-rank">NAAC A++ · NBA Accredited</div>
+              <div class="college-name">RV College of Engineering</div>
+              <div class="college-meta">Mysuru Road, Bangalore · Est. 1963</div>
+              <div class="college-tags-row">
+                <span class="col-tag">CSE · ECE · ME · Civil</span>
+                <span class="col-tag">₹2.5L – 4L LPA Avg</span>
+                <span class="col-tag">Top Placements</span>
+              </div>
+            </div>
+          </div>
+          <div class="college-card">
+            <img
+              class="college-img"
+              src="assets/ramaiah.jpg"
+              alt="MS Ramaiah"
+            />
+            <div class="college-body">
+              <div class="college-rank">NAAC A+ · Autonomous</div>
+              <div class="college-name">MS Ramaiah Institute of Technology</div>
+              <div class="college-meta">
+                MSRIT Post, M S R Nagar, Mathikere, Bengaluru
+              </div>
+              <div class="college-tags-row">
+                <span class="col-tag">CSE · AIDS · ISE · EEE</span>
+                <span class="col-tag">₹3L – 5L LPA Avg</span>
+                <span class="col-tag">MNC-Focused</span>
+              </div>
+            </div>
+          </div>
+          <div class="college-card">
+            <img class="college-img" src="assets/bms.jpg" alt="BMSCE" />
+            <div class="college-body">
+              <div class="college-rank">NAAC A · 60+ Years Legacy</div>
+              <div class="college-name">BMS College of Engineering</div>
+              <div class="college-meta">
+                Bull Temple Road, Bangalore · Est. 1946
+              </div>
+              <div class="college-tags-row">
+                <span class="col-tag">CSE · ECE · EEE · ME</span>
+                <span class="col-tag">₹2L – 4.5L LPA Avg</span>
+                <span class="col-tag">Strong Alumni</span>
+              </div>
+            </div>
+          </div>
+          <div class="college-card">
+            <img
+              class="college-img"
+              src="assets/dayanand.jpg"
+              alt="Dayananda Sagar"
+            />
+            <div class="college-body">
+              <div class="college-rank">NAAC A · UGC Recognized</div>
+              <div class="college-name">Dayananda Sagar University</div>
+              <div class="college-meta">
+                Harohalli, Kanakapura Road, Bangalore · Est. 1979
+              </div>
+              <div class="college-tags-row">
+                <span class="col-tag">B.Tech · M.Tech · MBA</span>
+                <span class="col-tag">₹1.8L – 3.5L LPA Avg</span>
+                <span class="col-tag">Industry Tie-ups</span>
+              </div>
+            </div>
+          </div>
+          <div class="college-card">
+            <img
+              class="college-img"
+              src="assets/newhorizon.jpg"
+              alt="New Horizon"
+            />
+            <div class="college-body">
+              <div class="college-rank">NAAC A+ · Innovation Hub</div>
+              <div class="college-name">New Horizon College of Engineering</div>
+              <div class="college-meta">
+                Outer Ring Road, Bangalore · Est. 2001
+              </div>
+              <div class="college-tags-row">
+                <span class="col-tag">CSE · AIML · IoT · DS</span>
+                <span class="col-tag">₹2L – 4L LPA Avg</span>
+                <span class="col-tag">Tech-Forward</span>
+              </div>
+            </div>
+          </div>
+          <div class="college-card">
+            <img class="college-img" src="assets/cmrit.jpg" alt="CMR" />
+            <div class="college-body">
+              <div class="college-rank">NAAC A · Bangalore University</div>
+              <div class="college-name">CMR Institute of Technology</div>
+              <div class="college-meta">
+                ITPL Main Road, Bangalore · Est. 2000
+              </div>
+              <div class="college-tags-row">
+                <span class="col-tag">CSE · ECE · ME · Civil</span>
+                <span class="col-tag">₹1.5L – 3L LPA Avg</span>
+                <span class="col-tag">IT Corridor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px">
+          <button
+            class="btn-secondary"
+            onclick="openPopup()"
+            style="font-size: 15px; padding: 15px 36px"
+          >
+            See All 18 Partner Colleges →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process-section" id="process">
+      <div class="process-inner">
+        <div class="centered">
+          <div class="section-label">How It Works</div>
+          <h2 class="section-title">
+            Your Journey to Admission<br />in 5 Simple Steps
+          </h2>
+          <p class="section-desc" style="margin: 0 auto">
+            We've refined our process over 15 years to remove every roadblock
+            between you and your engineering seat.
+          </p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-circle" data-num="1">📋</div>
+            <div class="step-title">Share Your Details</div>
+            <div class="step-desc">
+              Tell us your marks, rank, branch preference, and budget range
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-circle" data-num="2">🔍</div>
+            <div class="step-title">Free Eligibility Analysis</div>
+            <div class="step-desc">
+              We match you with colleges where you have the highest chances
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-circle" data-num="3">🤝</div>
+            <div class="step-title">Expert Counselling Call</div>
+            <div class="step-desc">
+              30-minute deep dive with our senior counsellor — completely free
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-circle" data-num="4">📝</div>
+            <div class="step-title">Document Processing</div>
+            <div class="step-desc">
+              We handle all paperwork, forms, and applications end-to-end
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-circle" data-num="5">🎓</div>
+            <div class="step-title">Seat Confirmed!</div>
+            <div class="step-desc">
+              Receive your official admission letter and begin your journey
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px">
+          <button
+            class="btn-primary"
+            onclick="openPopup()"
+            style="font-size: 16px; padding: 17px 40px"
+          >
+            Start My Free Counselling →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testi-inner">
+        <div class="centered">
+          <div class="section-label">Student Success Stories</div>
+          <h2 class="section-title">
+            Real Students. Real Admissions.<br />Real Lives Changed.
+          </h2>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "I had 72% in boards and everyone told me top colleges were out of
+              reach. Management Quota Engineering Admissions got me into MS
+              Ramaiah for CSE in under 4 days. I still can't believe it
+              happened."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">AK</div>
+              <div>
+                <div class="testi-name">Arjun Kumar</div>
+                <div class="testi-college">MS Ramaiah · CSE · Batch 2023</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "We called at 9 PM panicking about admission deadlines. Our
+              counsellor picked up immediately, worked through the night, and my
+              daughter had her seat by morning. Exceptional service."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">SP</div>
+              <div>
+                <div class="testi-name">Sunita Prakash</div>
+                <div class="testi-college">
+                  Parent · RV College · ECE · 2024
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "They were completely transparent — told us exactly what fees to
+              expect, which documents were needed, and never asked for money
+              upfront. Got placed in BMSCE. Highly recommend."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">RM</div>
+              <div>
+                <div class="testi-name">Rahul Mehta</div>
+                <div class="testi-college">BMS College · ISE · Batch 2022</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "As an NRI student, the admission process felt overwhelming from
+              abroad. Management Quota Engineering Admissions handled everything
+              remotely — documents, verification, even the fee payment. Seamless
+              experience."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">PD</div>
+              <div>
+                <div class="testi-name">Priya Desai</div>
+                <div class="testi-college">NRI Quota · New Horizon · 2023</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "My COMEDK rank wasn't great but they found me a AIML branch in a
+              college with great placements. Now I'm in my second year and
+              already have a pre-placement offer from a startup."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">VS</div>
+              <div>
+                <div class="testi-name">Vikram Sharma</div>
+                <div class="testi-college">Dayananda Sagar · AIML · 2022</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">
+              "What I loved most was the WhatsApp updates. Every single step —
+              document submitted, form verified, seat allocated — I knew about
+              it in real time. Never felt left in the dark."
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">NK</div>
+              <div>
+                <div class="testi-name">Neha Kulkarni</div>
+                <div class="testi-college">
+                  CMR Institute · CSE · Batch 2024
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELIGIBILITY -->
+    <section class="eligibility-section" id="eligibility">
+      <div class="elig-inner">
+        <div class="section-label">Free Tool</div>
+        <h2 class="section-title">Is Engineering Admission Right for You?</h2>
+        <p class="section-desc" style="margin: 0 auto 0">
+          Answer 3 simple questions and get your personalised college shortlist
+          in under 2 minutes.
+        </p>
+        <div class="elig-card">
+          <div class="elig-steps">
+            <div class="elig-step">
+              <div class="elig-emoji">📊</div>
+              <div class="elig-step-title">Share Your Scores</div>
+              <div class="elig-step-desc">
+                Board marks, KCET / COMEDK rank, or JEE score — any one works
+              </div>
+            </div>
+            <div class="elig-step">
+              <div class="elig-emoji">🎯</div>
+              <div class="elig-step-title">Pick Your Branch</div>
+              <div class="elig-step-desc">
+                CSE, AIML, ECE, ME — tell us what excites you most
+              </div>
+            </div>
+            <div class="elig-step">
+              <div class="elig-emoji">📩</div>
+              <div class="elig-step-title">Get Your Report</div>
+              <div class="elig-step-desc">
+                We send a personalised college shortlist via WhatsApp within
+                minutes
+              </div>
+            </div>
+          </div>
+          <button
+            class="btn-primary"
+            onclick="openPopup()"
+            style="
+              font-size: 16px;
+              padding: 17px 48px;
+              margin: 0 auto;
+              display: flex;
+              justify-content: center;
+              gap: 12px;
+            "
+          >
+            📩 Check My Eligibility Now — It's Free
+          </button>
+          <div
+            class="form-note"
+            style="
+              color: rgba(255, 255, 255, 0.35);
+              font-size: 12px;
+              text-align: center;
+              margin-top: 12px;
+            "
+          >
+            No registration · No credit card · Takes 60 seconds
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="faq-inner">
+        <div class="centered">
+          <div class="section-label">FAQs</div>
+          <h2 class="section-title">Questions Students Ask Us Most</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              What is management quota admission and how does it work?<span
+                class="faq-icon"
+                >+</span
+              >
+            </div>
+            <div class="faq-a">
+              <p>
+                Management quota seats are allocated directly by college
+                management, separate from the government merit quota
+                (KCET/COMEDK). These seats allow students with slightly lower
+                ranks or marks to secure admission in top colleges by paying a
+                higher, fixed fee. We facilitate the entire process — from
+                shortlisting colleges to documentation and final seat
+                confirmation.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              What is the minimum percentage required for management quota?<span
+                class="faq-icon"
+                >+</span
+              >
+            </div>
+            <div class="faq-a">
+              <p>
+                Most top colleges require a minimum of 45–60% in PCM at 10+2
+                level for management quota admission. However, exact cutoffs
+                vary by college and branch. Share your marks with us and we'll
+                tell you exactly which colleges you're eligible for — free of
+                charge.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              How long does the admission process take?<span class="faq-icon"
+                >+</span
+              >
+            </div>
+            <div class="faq-a">
+              <p>
+                In most cases, we can confirm a seat within 24–72 hours of your
+                initial enquiry, subject to document availability. Our
+                streamlined process has helped hundreds of families avoid
+                last-minute panics during admission season. The sooner you reach
+                out, the better your options.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              Are there any hidden charges or advance payments required?<span
+                class="faq-icon"
+                >+</span
+              >
+            </div>
+            <div class="faq-a">
+              <p>
+                Absolutely not. We do not collect any advance fee or ask for
+                upfront payment. Our service is completely transparent — you'll
+                receive a detailed written breakdown of all costs (college fee +
+                management fee + our service charge) before you decide to
+                proceed. Zero surprises.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              Which engineering branches are available through management
+              quota?<span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+              <p>
+                Most colleges offer management quota seats in all major branches
+                including Computer Science Engineering (CSE), AI & Machine
+                Learning (AIML), Electronics & Communication (ECE), Electrical
+                (EEE), Mechanical (ME), Civil, Information Science (ISE), and
+                Data Science. Branch availability depends on the specific
+                college.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              Can students from other states apply for Bangalore engineering
+              colleges?<span class="faq-icon">+</span>
+            </div>
+            <div class="faq-a">
+              <p>
+                Yes! Management quota seats are open to students from all states
+                across India, as well as NRI students. Students from
+                Maharashtra, Tamil Nadu, Andhra Pradesh, UP, and other states
+                frequently enrol in Bangalore colleges through our guidance. We
+                handle all state-specific documentation requirements.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              Is counselling really free? What's the catch?<span
+                class="faq-icon"
+                >+</span
+              >
+            </div>
+            <div class="faq-a">
+              <p>
+                Our counselling, eligibility check, and college shortlisting are
+                completely free — no catch. We earn a service fee only after you
+                successfully confirm your admission through us. This means we're
+                100% motivated to get you the best possible seat at a college
+                that suits your goals and budget.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <div class="cta-banner">
+      <h2>Seats Are Filling Up Fast.<br />Secure Yours Today.</h2>
+      <p>
+        Management quota seats in top colleges are limited and go quickly during
+        admission season. Don't wait until your preferred college is full —
+        reach out now.
+      </p>
+      <div class="cta-banner-btns">
+        <a href="tel:+917676080008" class="btn-navy"
+          >📞 Call Now: +91 7676 080008</a
+        >
+        <a
+          href="https://wa.me/917676080008?text=Hi!%20I%20want%20to%20enquire%20about%20engineering%20admission%20in%20Bangalore."
+          target="_blank"
+          class="btn-outline-navy"
+          >💬 WhatsApp Us Instantly</a
+        >
+        <button class="btn-navy" onclick="openPopup()">
+          📩 Get Free Eligibility Check
+        </button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo" style="display: inline-flex">
+              <div
+                class="logo-icon"
+                style="width: 38px; height: 38px; font-size: 17px"
+              >
+                <img
+                  src="assets/logo.png"
+                  alt="MQEA Logo"
+                  style="height: 40px; width: auto"
+                />
+              </div>
+              <div class="logo-text" style="margin-left: 10px">
+                Management Quota Engineering Admissions<span
+                  >Bangalore · Est. 2012</span
+                >
+              </div>
+            </div>
+            <p>
+              Bangalore's most trusted engineering admission counselling firm.
+              Serving students and families since 2012 with complete
+              transparency, zero advance fees, and a 98% success rate.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn">📘</a>
+              <a href="#" class="social-btn">📸</a>
+              <a href="#" class="social-btn">▶️</a>
+              <a href="#" class="social-btn">💼</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Colleges</h4>
+            <a href="#">RV College of Engineering</a>
+            <a href="#">MS Ramaiah Institute</a>
+            <a href="#">BMS College of Engineering</a>
+            <a href="#">Dayananda Sagar University</a>
+            <a href="#">New Horizon College</a>
+            <a href="#">CMR Institute of Technology</a>
+            <a href="#">PES University</a>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#">Management Quota Seats</a>
+            <a href="#">NRI Quota Admissions</a>
+            <a href="#">KCET Counselling Help</a>
+            <a href="#">COMEDK Guidance</a>
+            <a href="#">Branch Selection</a>
+            <a href="#">Education Loan Help</a>
+            <a href="#">Document Assistance</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="tel:+917676080008">📞 +91 7676 080008</a>
+            <a href="mailto:snehakukkreja07@gmail.com"
+              >✉️ snehakukkreja07@gmail.com</a
+            >
+            <a href="#">📍 MG Road, Bangalore 560001</a>
+            <a href="#">⏰ Mon–Sat: 9 AM – 7 PM</a>
+            <a
+              href="#"
+              style="margin-top: 10px"
+              onclick="
+                openPopup();
+                return false;
+              "
+              >→ Free Counselling Form</a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2025 Management Quota Engineering Admissions · All Rights Reserved
+          </p>
+          <div class="footer-badges">
+            <span class="fbadge">ISO 9001:2015</span>
+            <span class="fbadge">NAAC Approved</span>
+            <span class="fbadge">15 Yrs Experience</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <div class="whatsapp-float">
+      <div class="wa-tooltip">💬 Chat with us on WhatsApp!</div>
+      <a
+        class="wa-btn"
+        href="https://wa.me/917676080008?text=Hi!%20I%20want%20to%20know%20about%20engineering%20admission%20in%20Bangalore."
+        target="_blank"
+        title="WhatsApp"
+      >
+        <svg
+          width="30"
+          height="30"
+          viewBox="0 0 30 30"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M15 2C7.82 2 2 7.82 2 15c0 2.29.6 4.44 1.64 6.31L2 28l6.88-1.61A12.93 12.93 0 0015 28c7.18 0 13-5.82 13-13S22.18 2 15 2z"
+            fill="white"
+          />
+          <path
+            d="M20.6 18.1c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.67.15-.2.3-.78.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.89-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.5-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46 0 1.45 1.06 2.86 1.2 3.06.14.2 2.08 3.18 5.04 4.46.7.3 1.25.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.57-.35z"
+            fill="#25D366"
+          />
+        </svg>
+      </a>
+    </div>
+
+    <!-- POPUP MODAL -->
+    <div
+      class="popup-overlay"
+      id="popupOverlay"
+      onclick="closePopupOutside(event)"
+    >
+      <div class="popup-box" id="popupBox">
+        <div id="popupFormArea">
+          <div class="popup-top">
+            <div class="popup-close" onclick="closePopup()">✕</div>
+            <div class="popup-top-badge">
+              ⚡ Free · No Obligations · Instant Response
+            </div>
+            <h2 class="popup-h">Claim Your Free Eligibility Check</h2>
+            <p class="popup-sub">
+              Join 5,000+ students who secured top Bangalore engineering seats
+              through us. Fill the form and a senior counsellor will reach you
+              within 30 minutes.
+            </p>
+          </div>
+          <div class="popup-body">
+            <div class="popup-perks">
+              <!-- <div class="popup-perk">
+                <span class="popup-perk-icon">✅</span> No advance payment
+                required
+              </div>
+              <div class="popup-perk">
+                <span class="popup-perk-icon">✅</span> Personalised college
+                shortlist
+              </div>
+              <div class="popup-perk">
+                <span class="popup-perk-icon">✅</span> 48-hour seat
+                confirmation
+              </div>
+              <div class="popup-perk">
+                <span class="popup-perk-icon">✅</span> 100% confidential
+                enquiry
+              </div> -->
+            </div>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="pName" placeholder="e.g. Rahul Sharma" />
+            </div>
+            <div class="form-group">
+              <label>Mobile Number</label>
+              <input
+                type="tel"
+                id="pPhone"
+                placeholder="+91 98765 43210"
+                maxlength="13"
+              />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input
+                type="email"
+                id="pEmail"
+                placeholder="youremail@gmail.com"
+              />
+            </div>
+            <div class="form-group">
+              <label>10+2 Percentage / Entrance Rank</label>
+              <input
+                type="text"
+                id="pScore"
+                placeholder="e.g. 75% or KCET Rank 12000"
+              />
+            </div>
+            <div class="form-group">
+              <label>Preferred Branch</label>
+              <select id="pBranch">
+                <option value="" disabled selected>
+                  Select branch preference
+                </option>
+                <option>Computer Science Engineering (CSE)</option>
+                <option>AI & Machine Learning (AIML)</option>
+                <option>Electronics & Communication (ECE)</option>
+                <option>Information Science (ISE)</option>
+                <option>Electrical Engineering (EEE)</option>
+                <option>Mechanical Engineering (ME)</option>
+                <option>Data Science (DS)</option>
+                <option>Civil Engineering</option>
+                <option>No preference / Help me choose</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>State / City You're From</label>
+              <input
+                type="text"
+                id="pCity"
+                placeholder="e.g. Mumbai, Maharashtra"
+              />
+            </div>
+            <button class="popup-submit" onclick="submitForm()">
+              🎓 Get My Free Eligibility Report →
+            </button>
+            <div class="popup-trust">
+              <div class="popup-trust-item">
+                <span class="popup-trust-icon">🔒</span> SSL Secured
+              </div>
+              <div class="popup-trust-item">
+                <span class="popup-trust-icon">🙅</span> Zero Spam
+              </div>
+              <div class="popup-trust-item">
+                <span class="popup-trust-icon">⭐</span> 4.9/5 Rating
+              </div>
+              <div class="popup-trust-item">
+                <span class="popup-trust-icon">📞</span> Response in 30 min
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popup-success" id="popupSuccess">
+          <div class="success-emoji">🎉</div>
+          <div class="success-title">You're All Set!</div>
+          <p class="success-msg">
+            Thank you! Our senior counsellor will call you within
+            <strong style="color: var(--gold)">30 minutes</strong> to discuss
+            your eligibility and best college options.<br /><br />In the
+            meantime, feel free to WhatsApp us at
+            <strong style="color: var(--gold)">+91 7676 080008</strong> for any
+            urgent queries.
+          </p>
+          <div
+            style="
+              margin-top: 28px;
+              display: flex;
+              gap: 14px;
+              justify-content: center;
+              flex-wrap: wrap;
+            "
+          >
+            <a
+              href="https://wa.me/917676080008"
+              target="_blank"
+              class="btn-primary"
+              style="font-size: 14px; padding: 13px 24px"
+              >💬 WhatsApp Now</a
+            >
+            <button
+              onclick="closePopup()"
+              class="btn-secondary"
+              style="
+                font-size: 14px;
+                padding: 13px 24px;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                border-radius: 10px;
+                background: transparent;
+                color: rgba(255, 255, 255, 0.7);
+                cursor: pointer;
+                font-family: &quot;DM Sans&quot;, sans-serif;
+              "
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // NAVBAR scroll
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        nav.classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // MOBILE MENU
+      function toggleMobile() {
+        document.getElementById("mobileMenu").classList.toggle("open");
+      }
+
+      // FAQ
+      function toggleFaq(el) {
+        const item = el.parentElement;
+        const wasOpen = item.classList.contains("open");
+        document
+          .querySelectorAll(".faq-item")
+          .forEach((i) => i.classList.remove("open"));
+        if (!wasOpen) item.classList.add("open");
+      }
+
+      // POPUP
+      function openPopup() {
+        document.getElementById("popupOverlay").classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+      function closePopup() {
+        document.getElementById("popupOverlay").classList.remove("active");
+        document.body.style.overflow = "";
+        setTimeout(() => {
+          document.getElementById("popupFormArea").style.display = "block";
+          document.getElementById("popupSuccess").classList.remove("show");
+        }, 400);
+      }
+      function closePopupOutside(e) {
+        if (e.target === document.getElementById("popupOverlay")) closePopup();
+      }
+      function submitForm() {
+        const name = document.getElementById("pName").value.trim();
+        const phone = document.getElementById("pPhone").value.trim();
+        if (!name || !phone) {
+          alert("Please enter your name and mobile number to continue.");
+          return;
+        }
+        document.getElementById("popupFormArea").style.display = "none";
+        document.getElementById("popupSuccess").classList.add("show");
+      }
+
+      // COUNTER ANIMATION
+      function animateCounters() {
+        document.querySelectorAll("[data-target]").forEach((el) => {
+          const target = parseInt(el.dataset.target);
+          const suffix = target >= 1000 ? "+" : target === 98 ? "%" : "+";
+          let count = 0;
+          const step = target / 60;
+          const timer = setInterval(() => {
+            count = Math.min(count + step, target);
+            el.textContent = Math.floor(count) + suffix;
+            if (count >= target) clearInterval(timer);
+          }, 25);
+        });
+      }
+      // Trigger on scroll
+      let counted = false;
+      window.addEventListener("scroll", () => {
+        const band = document.querySelector(".stats-band");
+        if (!counted && band) {
+          const rect = band.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.85) {
+            counted = true;
+            animateCounters();
+          }
+        }
+      });
+
+      // Auto open popup after 8s
+      setTimeout(() => {
+        if (
+          !document.getElementById("popupOverlay").classList.contains("active")
+        ) {
+          openPopup();
+        }
+      }, 8000);
+
+      // ESC key close
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closePopup();
+      });
+    </script>
+  </body>
+</html>
